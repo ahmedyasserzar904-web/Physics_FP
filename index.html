@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>فوتون - فيزياء الصف الثاني الثانوي</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <header>
+        <div class="header-logo-container">
+            <svg viewBox="0 0 600 360" xmlns="http://www.w3.org/2000/svg">
+                <path class="wave-path" d="M 165 162 C 182 162, 188 122, 206 122 C 226 122, 234 196, 254 196 C 274 196, 282 122, 302 122 C 320 122, 326 196, 346 196 C 362 196, 368 180, 374 172" fill="none" stroke="#0A7075" stroke-width="11" stroke-linecap="round" />
+                <polygon class="play-triangle" points="330,130 362,148 330,166" fill="none" stroke="#0A7075" stroke-width="10" stroke-linejoin="round" />
+                <circle class="photon-dot" cx="392" cy="168" r="11" fill="#C29B38" />
+                <text class="brand-text" x="300" y="275" text-anchor="middle" fill="#1C2D37" font-size="64" font-weight="600" font-family="Cairo">فوتون</text>
+            </svg>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#lessons">الدروس</a></li>
+                <li><a href="#about">عن المشروع</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <h1>منصة فوتون التعليمية<br><span>لفيزياء الصف الثاني الثانوي</span></h1>
+                    <p>فيديوهات تفاعلية مصممة خصيصاً لتبسيط الظواهر الفيزيائية والتجارب بطريقة بصرية ومبسطة.</p>
+                    <a href="#lessons" class="btn-start">تصفح الدروس</a>
+                </div>
+                <div class="hero-motion-graphic">
+                    <svg viewBox="0 0 600 360" xmlns="http://www.w3.org/2000/svg">
+                        <style>
+                            .wave-anim {
+                                stroke-dasharray: 620;
+                                stroke-dashoffset: 620;
+                                animation: drawWave 2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+                            }
+                            @keyframes drawWave {
+                                to { stroke-dashoffset: 0; }
+                            }
+                        </style>
+                        <path class="wave-anim" d="M 165 162 C 182 162, 188 122, 206 122 C 226 122, 234 196, 254 196 C 274 196, 282 122, 302 122 C 320 122, 326 196, 346 196 C 362 196, 368 180, 374 172" fill="none" stroke="#0A7075" stroke-width="11" stroke-linecap="round" />
+                        <polygon points="330,130 362,148 330,166" fill="none" stroke="#0A7075" stroke-width="10" stroke-linejoin="round" />
+                        <circle cx="392" cy="168" r="11" fill="#C29B38" />
+                        <text x="300" y="275" text-anchor="middle" fill="#1C2D37" font-size="64" font-weight="700" font-family="Cairo">فوتون</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <section id="lessons" class="lessons">
+            <div class="container">
+                <h2>دروس الفيزياء</h2>
+                <p>اختر درساً للبدء في الرحلة التفاعلية (ظاهرة فيزيائية ⟵ تجربة بشرية ⟵ قوانين ورموز)</p>
+                <div class="lessons-grid" id="lessons-grid">
+                    <!-- سيتم إضافة الدروس فور وصول الفيديوهات -->
+                </div>
+            </div>
+        </section>
+
+        <section id="video-player-section" class="video-player-section" id="player-container">
+            <div class="container">
+                <div class="video-wrapper">
+                    <div id="video-player"></div>
+                    <div id="video-question"></div>
+                    <button id="next-btn" class="btn-start" style="display: none; margin-top: 1rem;">الفيديو التالي</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2>عن المشروع</h2>
+                <p>مشروع تخرج طلاب كلية التربية - قسم الفيزياء، موجه خصيصاً لطلاب الصف الثاني الثانوي لتبسيط مفاهيم الفيزياء.</p>
+                <ul>
+                    <li>عرض الظواهر الفيزيائية وسؤال "ماذا تلاحظ...؟"</li>
+                    <li>تجارب بشرية تقرّب الفهم للطلاب</li>
+                    <li>شرح القوانين والرموز بكل درس</li>
+                    <li>تسلسل تفاعلي ذكي لكل درس</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 مشروع فوتون - جميع الحقوق محفوظة</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
